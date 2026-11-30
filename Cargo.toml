@@ -6,4 +6,9 @@ license = "Apache-2.0"
 publish = false
 
 [dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "charset", "http2", "rustls-no-provider"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "logging", "std", "tls12"] }
 serde_json = "1"
+
+[dev-dependencies]
+mockito = "1"

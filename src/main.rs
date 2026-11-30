@@ -1,4 +1,8 @@
+mod connection;
+mod error;
+mod handlers;
 mod rpc;
+mod sql_api;
 
 use std::io::{self, BufRead, Write};
 
