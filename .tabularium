@@ -3,7 +3,7 @@
   "id": "snowflake",
   "name": "Snowflake",
   "version": "0.1.0-alpha.1",
-  "description": "Development scaffold for the Snowflake database driver. Database connectivity and query execution are planned.",
+  "description": "Snowflake database driver for Tabularis. Tests a connection with a programmatic access token over the Snowflake SQL API; browsing and query execution are planned.",
   "category": "database",
   "tags": [
     "driver",
@@ -15,7 +15,7 @@
   "readme": "README.md",
   "homepage": "https://github.com/TabularisDB/tabularis-snowflake-plugin",
   "documentation_url": "https://github.com/TabularisDB/tabularis-snowflake-plugin#readme",
-  "min_runtime_version": "0.20.0",
+  "min_runtime_version": "0.29.0",
   "support": {
     "issues_url": "https://github.com/TabularisDB/tabularis-snowflake-plugin/issues"
   },
@@ -26,6 +26,25 @@
   ],
   "default_port": 443,
   "default_username": "",
+  "connection_fields": {
+    "host": {
+      "label": "Account identifier",
+      "placeholder": "myorg-myaccount"
+    },
+    "port": {
+      "hidden": true
+    },
+    "username": {
+      "hidden": true
+    },
+    "password": {
+      "label": "Programmatic access token"
+    },
+    "database": {
+      "label": "Database (optional)",
+      "placeholder": "ANALYTICS"
+    }
+  },
   "executable": "snowflake-plugin",
   "capabilities": {
     "schemas": false,
